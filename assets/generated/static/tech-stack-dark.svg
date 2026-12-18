@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" role="img" aria-label="Technology Architecture — Harsh Poshiya">
+  <title>Technology Architecture — Harsh Poshiya</title>
+  <desc>Organized technology stack across Frontend, Backend, Databases, AI, Dev Tools, and Infrastructure.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="334.5" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#0F1720"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#0F1720"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#25313C" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#49E9A0" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">harsh@github:~$ cat ./tech-stack</text>
+  <g>
+    <rect x="28" y="52" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="28" y="66" width="3" height="16" rx="1.5" fill="#49E9A0"/>
+    <text x="44" y="79" class="mono" font-size="12.5" font-weight="700" fill="#49E9A0">FRONTEND</text>
+    <text x="44" y="102" class="mono" font-size="11.5" fill="#F1F5F9">React.js  •  TypeScript  •  JavaScript  •  HTML5</text>
+    <text x="44" y="121" class="mono" font-size="11.5" fill="#94A3B8">CSS3  •  Tailwind CSS  •  Bootstrap</text>
+  </g>
+  <g>
+    <rect x="458" y="52" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="458" y="66" width="3" height="16" rx="1.5" fill="#38BDF8"/>
+    <text x="474" y="79" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">BACKEND</text>
+    <text x="474" y="102" class="mono" font-size="11.5" fill="#F1F5F9">Python  •  Django  •  Node.js  •  Express.js</text>
+    <text x="474" y="121" class="mono" font-size="11.5" fill="#94A3B8">ASP.NET Core (C#)  •  PHP</text>
+  </g>
+  <g>
+    <rect x="28" y="150" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="28" y="164" width="3" height="16" rx="1.5" fill="#49E9A0"/>
+    <text x="44" y="177" class="mono" font-size="12.5" font-weight="700" fill="#49E9A0">DATABASES</text>
+    <text x="44" y="200" class="mono" font-size="11.5" fill="#F1F5F9">MySQL  •  MongoDB  •  SQL Server</text>
+  </g>
+  <g>
+    <rect x="458" y="150" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="458" y="164" width="3" height="16" rx="1.5" fill="#38BDF8"/>
+    <text x="474" y="177" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">AI &amp; DATA</text>
+    <text x="474" y="200" class="mono" font-size="11.5" fill="#F1F5F9">Ollama  •  Local LLMs  •  Agentic AI  •  NLP</text>
+    <text x="474" y="219" class="mono" font-size="11.5" fill="#94A3B8">Pandas  •  NumPy  •  Scikit-learn  •  AI Automation</text>
+  </g>
+  <g>
+    <rect x="28" y="248" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="28" y="262" width="3" height="16" rx="1.5" fill="#49E9A0"/>
+    <text x="44" y="275" class="mono" font-size="12.5" font-weight="700" fill="#49E9A0">DEVELOPER TOOLS</text>
+    <text x="44" y="298" class="mono" font-size="11.5" fill="#F1F5F9">Git  •  GitHub  •  GitHub Actions  •  VS Code</text>
+    <text x="44" y="317" class="mono" font-size="11.5" fill="#94A3B8">Antigravity  •  Linux  •  Termux</text>
+  </g>
+  <g>
+    <rect x="458" y="248" width="414" height="84" rx="8" fill="#111A24" stroke="#25313C"/>
+    <rect x="458" y="262" width="3" height="16" rx="1.5" fill="#38BDF8"/>
+    <text x="474" y="275" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8">INFRASTRUCTURE</text>
+    <text x="474" y="298" class="mono" font-size="11.5" fill="#F1F5F9">Self-Hosted Apps  •  Home Server  •  SSH  •  Tailscale</text>
+    <text x="474" y="317" class="mono" font-size="11.5" fill="#94A3B8">Personal Cloud</text>
+  </g>
+</svg>

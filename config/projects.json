@@ -1,0 +1,70 @@
+{
+  "featured": [
+    {
+      "slug": "krishisetu-ai",
+      "repo": "KRISHISETU-AI",
+      "title": "KRISHISETU-AI",
+      "description": "AI-driven agricultural decision support platform for smarter farming.",
+      "tech": ["Python", "AI / ML", "Web"],
+      "feature": "Crop & farming decision intelligence with live deployment",
+      "repo_url": "https://github.com/poshiyaharsh/KRISHISETU-AI",
+      "live_url": "https://krishisetu-ai-gamma.vercel.app/",
+      "status": "LIVE"
+    },
+    {
+      "slug": "clutch",
+      "repo": "clutch",
+      "title": "Clutch",
+      "description": "Full-featured hackathon management portal built with ASP.NET Core 8.",
+      "tech": ["C#", "ASP.NET Core 8", "SQL"],
+      "feature": "Event management, team formation, and project submissions",
+      "repo_url": "https://github.com/poshiyaharsh/clutch",
+      "live_url": "",
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "stackdoctor",
+      "repo": "StackDoctor",
+      "title": "StackDoctor",
+      "description": "Developer diagnostic and stack health analysis application.",
+      "tech": ["TypeScript", "Node.js", "Web"],
+      "feature": "Automated stack inspection and issue diagnostics",
+      "repo_url": "https://github.com/poshiyaharsh/StackDoctor",
+      "live_url": "",
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "hackathon-idea-agent",
+      "repo": "Hackathon_Idea_Generator_Agent",
+      "title": "Hackathon Idea Agent",
+      "description": "Agentic AI web app to generate, refine, and structure hackathon ideas.",
+      "tech": ["EJS", "Gemini", "Groq"],
+      "feature": "Multi-model agentic ideation and project scoping",
+      "repo_url": "https://github.com/poshiyaharsh/Hackathon_Idea_Generator_Agent",
+      "live_url": "",
+      "status": "FEATURED"
+    },
+    {
+      "slug": "moonshine-money",
+      "repo": "Moonshine-Money",
+      "title": "Moonshine Money",
+      "description": "Modern TypeScript personal finance and money tracking application.",
+      "tech": ["TypeScript", "Frontend", "UI/UX"],
+      "feature": "Clean financial tracking and structured workflows",
+      "repo_url": "https://github.com/poshiyaharsh/Moonshine-Money",
+      "live_url": "",
+      "status": "ACTIVE"
+    },
+    {
+      "slug": "portfolio",
+      "repo": "Portfolio",
+      "title": "Developer Portfolio",
+      "description": "Personal developer portfolio showcasing projects, skills, and contact.",
+      "tech": ["JavaScript", "React", "Vercel"],
+      "feature": "Responsive showcase deployed on harshposhiya.tech",
+      "repo_url": "https://github.com/poshiyaharsh/Portfolio",
+      "live_url": "https://harshposhiya.tech",
+      "status": "LIVE"
+    }
+  ]
+}

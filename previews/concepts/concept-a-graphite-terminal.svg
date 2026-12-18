@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title-a desc-a">
+  <title id="title-a">Concept A: Graphite Terminal Header</title>
+  <desc id="desc-a">Harsh Poshiya - AI and Full Stack Developer. Building ideas into intelligent systems.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes revealBar { from { width: 0; } to { width: 844px; } }
+    .s1 { opacity: 0; animation: fadeSlide 0.45s ease-out 0.1s forwards; }
+    .s2 { opacity: 0; animation: fadeSlide 0.45s ease-out 0.45s forwards; }
+    .s3 { opacity: 0; animation: fadeSlide 0.45s ease-out 0.8s forwards; }
+    .s4 { opacity: 0; animation: fadeSlide 0.45s ease-out 1.15s forwards; }
+    .s5 { opacity: 0; animation: fadeSlide 0.5s ease-out 1.5s forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2, .s3, .s4, .s5 { opacity: 1; animation: none; transform: none; }
+    }
+  </style>
+  <rect x="0" y="0" width="900" height="260" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="36" rx="11" fill="#0F1720"/>
+  <line x1="1" y1="37" x2="899" y2="37" stroke="#25313C" stroke-width="1"/>
+  <circle cx="22" cy="19" r="5.5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="40" cy="19" r="5.5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="58" cy="19" r="5.5" fill="#49E9A0" opacity="0.85"/>
+  <text x="450" y="23" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8">harsh@github:~ — ./initialize-profile</text>
+
+  <!-- Left Identity -->
+  <g class="s1">
+    <text x="32" y="84" class="mono" font-size="30" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">HARSH POSHIYA</text>
+  </g>
+  <g class="s2">
+    <text x="32" y="112" class="mono" font-size="14" font-weight="600" letter-spacing="1.2" fill="#49E9A0">AI &amp; FULL STACK DEVELOPER</text>
+    <text x="32" y="140" class="mono" font-size="13" fill="#94A3B8">Building ideas into intelligent systems.</text>
+  </g>
+
+  <!-- Status Chips -->
+  <g class="s5">
+    <rect x="32" y="166" width="132" height="26" rx="5" fill="#111A24" stroke="#25313C"/>
+    <circle cx="46" cy="179" r="3.5" fill="#49E9A0"/>
+    <text x="58" y="183" class="mono" font-size="11" fill="#F1F5F9">OPEN TO WORK</text>
+
+    <rect x="174" y="166" width="128" height="26" rx="5" fill="#111A24" stroke="#25313C"/>
+    <text x="188" y="183" class="mono" font-size="11" fill="#38BDF8">HARSH.DEV V1.0</text>
+  </g>
+
+  <!-- Right Boot Sequence -->
+  <rect x="520" y="60" width="348" height="170" rx="8" fill="#111A24" stroke="#25313C"/>
+  <text x="538" y="86" class="mono s1" font-size="12" fill="#94A3B8">$ ./initialize-profile --verbose</text>
+  <text x="538" y="114" class="mono s2" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">Developer identity loaded</tspan></text>
+  <text x="538" y="140" class="mono s3" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">Engineering env initialized</tspan></text>
+  <text x="538" y="166" class="mono s4" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">AI &amp; web systems ready</tspan></text>
+  <text x="538" y="196" class="mono s5" font-size="12" fill="#38BDF8">[ READY ] <tspan fill="#F1F5F9">Welcome to my GitHub</tspan></text>
+
+  <!-- Bottom Accent Line -->
+  <rect x="28" y="238" width="844" height="2" rx="1" fill="#25313C"/>
+  <rect x="28" y="238" width="220" height="2" rx="1" fill="#49E9A0"/>
+</svg>

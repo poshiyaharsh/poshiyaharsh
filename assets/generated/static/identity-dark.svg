@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-label="Developer Identity — Harsh Poshiya">
+  <title>Developer Identity — Harsh Poshiya</title>
+  <desc>Neofetch-style profile for Harsh Poshiya (AI &amp; Full Stack Developer).</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="308.5" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#0F1720"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#0F1720"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#25313C" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#49E9A0" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">harsh@github:~$ whoami</text>
+  <rect x="28" y="52" width="360" height="236" rx="8" fill="#111A24" stroke="#25313C"/>
+  <text x="46" y="100.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ██╗  ██╗ █████╗ ██████╗ ███████╗██╗  ██╗</text>
+  <text x="46" y="116.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ██║  ██║██╔══██╗██╔══██╗██╔════╝██║  ██║</text>
+  <text x="46" y="132.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ███████║███████║██████╔╝███████╗███████║</text>
+  <text x="46" y="148.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ██╔══██║██╔══██║██╔══██╗╚════██║██╔══██║</text>
+  <text x="46" y="164.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ██║  ██║██║  ██║██║  ██║███████║██║  ██║</text>
+  <text x="46" y="180.0" class="mono" font-size="10.5" xml:space="preserve" fill="#49E9A0">  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝</text>
+  <text x="46" y="196.0" class="mono" font-size="10.5" xml:space="preserve" fill="#F1F5F9">                                          </text>
+  <text x="46" y="212.0" class="mono" font-size="10.5" xml:space="preserve" fill="#38BDF8">  [ PORTRAIT PIPELINE: STANDBY ]          </text>
+  <text x="46" y="228.0" class="mono" font-size="10.5" xml:space="preserve" fill="#94A3B8">  Provide local photo to render ASCII     </text>
+  <rect x="408" y="52" width="464" height="236" rx="8" fill="#111A24" stroke="#25313C"/>
+  <text x="428" y="82" class="mono" font-size="14" font-weight="700" fill="#49E9A0">poshiyaharsh@harsh.dev</text>
+  <line x1="428" y1="94" x2="852" y2="94" stroke="#25313C"/>
+  <text x="428" y="118" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Name      </text>
+  <text x="520" y="118" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="118" class="mono" font-size="12" fill="#F1F5F9">Harsh Poshiya</text>
+  <text x="428" y="139" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Role      </text>
+  <text x="520" y="139" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="139" class="mono" font-size="12" fill="#38BDF8">AI &amp; Full Stack Developer</text>
+  <text x="428" y="160" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Education </text>
+  <text x="520" y="160" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="160" class="mono" font-size="12" fill="#F1F5F9">MCA</text>
+  <text x="428" y="181" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Focus     </text>
+  <text x="520" y="181" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="181" class="mono" font-size="12" fill="#F1F5F9">AI, Web &amp; Automation</text>
+  <text x="428" y="202" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Frontend  </text>
+  <text x="520" y="202" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="202" class="mono" font-size="12" fill="#F1F5F9">React.js / TypeScript / Tailwind</text>
+  <text x="428" y="223" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Backend   </text>
+  <text x="520" y="223" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="223" class="mono" font-size="12" fill="#F1F5F9">Python / Node.js / ASP.NET Core</text>
+  <text x="428" y="244" class="mono" font-size="12" font-weight="600" fill="#49E9A0">AI &amp; Data </text>
+  <text x="520" y="244" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="244" class="mono" font-size="12" fill="#F1F5F9">Ollama / Local LLMs / Agentic AI</text>
+  <text x="428" y="265" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Award     </text>
+  <text x="520" y="265" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="265" class="mono" font-size="12" fill="#49E9A0">Cybershadez 2026 (2nd Prize)</text>
+  <text x="428" y="286" class="mono" font-size="12" font-weight="600" fill="#49E9A0">Status    </text>
+  <text x="520" y="286" class="mono" font-size="12" fill="#94A3B8">:</text>
+  <text x="536" y="286" class="mono" font-size="12" fill="#49E9A0">Open to internships, full-time roles, </text>
+</svg>

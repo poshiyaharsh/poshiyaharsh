@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-labelledby="title-c desc-c">
+  <title id="title-c">Concept C: Minimal Editorial Mono Header</title>
+  <desc id="desc-c">Harsh Poshiya - AI and Full Stack Developer.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    .e1 { opacity: 0; animation: slideUp 0.5s ease-out 0.1s forwards; }
+    .e2 { opacity: 0; animation: slideUp 0.5s ease-out 0.4s forwards; }
+    .e3 { opacity: 0; animation: slideUp 0.5s ease-out 0.7s forwards; }
+    @media (prefers-reduced-motion: reduce) { .e1, .e2, .e3 { opacity: 1; animation: none; transform: none; } }
+  </style>
+  <rect x="0" y="0" width="900" height="210" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1"/>
+  <text x="40" y="48" class="mono e1" font-size="12" fill="#49E9A0">harsh@github:~$ <tspan fill="#94A3B8">./initialize-profile</tspan></text>
+  <text x="40" y="98" class="mono e1" font-size="30" font-weight="700" fill="#F1F5F9">Harsh Poshiya</text>
+  <text x="40" y="128" class="mono e2" font-size="14" fill="#38BDF8">AI &amp; Full Stack Developer — Building ideas into intelligent systems.</text>
+  <line x1="40" y1="152" x2="860" y2="152" stroke="#25313C"/>
+  <text x="40" y="178" class="mono e3" font-size="12" fill="#94A3B8">MCA  •  TypeScript / Python / C#  •  Agentic AI  •  <tspan fill="#49E9A0">Open to Opportunities</tspan></text>
+</svg>

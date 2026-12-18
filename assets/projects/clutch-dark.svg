@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 172" width="440" height="172" role="img" aria-label="Project: Clutch">
+  <title>Project: Clutch</title>
+  <desc>Full-featured hackathon management portal built with ASP.NET Core 8.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="438.5" height="170.5" rx="10" fill="#111A24" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="0.75" y="16" width="3" height="22" rx="1.5" fill="#38BDF8"/>
+  <text x="20" y="32" class="mono" font-size="15" font-weight="700" fill="#F1F5F9">Clutch</text>
+  <rect x="354" y="16" width="68" height="20" rx="4" fill="#0F1720" stroke="#25313C"/>
+  <text x="388" y="30" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#38BDF8">ACTIVE</text>
+  <text x="20" y="60" class="mono" font-size="11.5" fill="#94A3B8">Full-featured hackathon management portal built with…</text>
+  <text x="20" y="84" class="mono" font-size="11" fill="#49E9A0">&gt; <tspan fill="#F1F5F9">Event management, team formation, and project submi…</tspan></text>
+  <rect x="20" y="102" width="56" height="22" rx="4" fill="#0F1720" stroke="#25313C"/>
+  <text x="48.0" y="117" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">C#</text>
+  <rect x="84" y="102" width="123" height="22" rx="4" fill="#0F1720" stroke="#25313C"/>
+  <text x="145.5" y="117" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">ASP.NET Core 8</text>
+  <rect x="215" y="102" width="56" height="22" rx="4" fill="#0F1720" stroke="#25313C"/>
+  <text x="243.0" y="117" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">SQL</text>
+  <line x1="20" y1="138" x2="420" y2="138" stroke="#25313C"/>
+  <text x="20" y="156" class="mono" font-size="10.5" fill="#94A3B8">PUBLIC REPO</text>
+  <text x="420" y="156" text-anchor="end" class="mono" font-size="10.5" fill="#49E9A0">View Repository →</text>
+</svg>

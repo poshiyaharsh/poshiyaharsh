@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 258" width="900" height="258" role="img" aria-label="Harsh Poshiya — AI &amp; Full Stack Developer">
+  <title>Harsh Poshiya — AI &amp; Full Stack Developer</title>
+  <desc>Harsh Poshiya. AI &amp; Full Stack Developer. Building ideas into intelligent systems.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="256.5" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#0F1720"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#0F1720"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#25313C" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#49E9A0" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">harsh@github:~$ ./initialize-profile</text>
+  <g>
+    <text x="32" y="84" class="mono" font-size="30" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">HARSH POSHIYA</text>
+  </g>
+  <g>
+    <text x="32" y="112" class="mono" font-size="14" font-weight="600" letter-spacing="1.2" fill="#49E9A0">AI &amp; FULL STACK DEVELOPER</text>
+    <text x="32" y="140" class="mono" font-size="13" fill="#94A3B8">Building ideas into intelligent systems.</text>
+  </g>
+  <g>
+    <rect x="32" y="166" width="136" height="26" rx="5" fill="#111A24" stroke="#25313C"/>
+    <circle cx="46" cy="179" r="3.5" fill="#49E9A0"/>
+    <text x="58" y="183" class="mono" font-size="11" fill="#F1F5F9">OPEN TO WORK</text>
+    <rect x="178" y="166" width="132" height="26" rx="5" fill="#111A24" stroke="#25313C"/>
+    <text x="192" y="183" class="mono" font-size="11" fill="#38BDF8">HARSH.DEV V1.0</text>
+  </g>
+  <rect x="520" y="58" width="348" height="168" rx="8" fill="#111A24" stroke="#25313C"/>
+  <text x="538" y="84" class="mono" font-size="12" fill="#94A3B8">$ ./initialize-profile --verbose</text>
+  <text x="538" y="112" class="mono" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">Developer identity loaded</tspan></text>
+  <text x="538" y="138" class="mono" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">Engineering env initialized</tspan></text>
+  <text x="538" y="164" class="mono" font-size="12" fill="#49E9A0">[ OK ] <tspan fill="#F1F5F9">AI &amp; web systems ready</tspan></text>
+  <text x="538" y="194" class="mono" font-size="12" fill="#38BDF8">[ READY ] <tspan fill="#F1F5F9">Welcome to my GitHub</tspan></text>
+  <rect x="28" y="238" width="844" height="2" rx="1" fill="#25313C"/>
+  <rect x="28" y="238" width="220" height="2" rx="1" fill="#49E9A0"/>
+</svg>
