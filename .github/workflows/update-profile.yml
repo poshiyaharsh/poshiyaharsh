@@ -1,0 +1,55 @@
+name: Update Developer Profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 06:17 UTC (11:47 AM IST)
+  workflow_dispatch:
+
+concurrency:
+  group: update-developer-profile
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install runtime dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements/base.txt
+
+      - name: Fetch data and build dynamic SVGs
+        run: python scripts/build_profile.py --dynamic --no-readme
+
+      - name: Validate generated profile assets
+        run: python scripts/validate_profile.py
+
+      - name: Check for meaningful data changes
+        id: changes
+        run: |
+          if git diff --ignore-matching-lines='"synced_at":' --quiet -- data/ && git diff --quiet -- assets/projects/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated assets
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json data/repositories.json assets/generated/ assets/projects/
+          git commit -m "chore(profile): sync contribution and repository assets"
+          git push

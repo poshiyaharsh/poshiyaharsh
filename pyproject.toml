@@ -1,0 +1,9 @@
+[project]
+name = "harsh-dev-profile"
+version = "1.0.0"
+description = "HARSH.DEV — Animated GitHub Developer Profile System for poshiyaharsh"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "accent": "emerald",
+      "items": ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"]
+    },
+    {
+      "name": "Backend",
+      "accent": "cyan",
+      "items": ["Python", "Django", "Node.js", "Express.js", "ASP.NET Core (C#)", "PHP"]
+    },
+    {
+      "name": "Databases",
+      "accent": "emerald",
+      "items": ["MySQL", "MongoDB", "SQL Server"]
+    },
+    {
+      "name": "AI & Data",
+      "accent": "cyan",
+      "items": ["Ollama", "Local LLMs", "Agentic AI", "NLP", "Pandas", "NumPy", "Scikit-learn", "AI Automation"]
+    },
+    {
+      "name": "Developer Tools",
+      "accent": "emerald",
+      "items": ["Git", "GitHub", "GitHub Actions", "VS Code", "Antigravity", "Linux", "Termux"]
+    },
+    {
+      "name": "Infrastructure",
+      "accent": "cyan",
+      "items": ["Self-Hosted Apps", "Home Server", "SSH", "Tailscale", "Personal Cloud"]
+    }
+  ]
+}

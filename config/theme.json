@@ -1,0 +1,32 @@
+{
+  "font_family": "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace",
+  "canvas_width": 900,
+  "themes": {
+    "dark": {
+      "bg_primary": "#090D12",
+      "bg_secondary": "#0F1720",
+      "bg_card": "#111A24",
+      "border": "#25313C",
+      "text_primary": "#F1F5F9",
+      "text_secondary": "#94A3B8",
+      "accent_emerald": "#49E9A0",
+      "accent_cyan": "#38BDF8",
+      "accent_amber": "#F59E0B",
+      "accent_red": "#EF4444",
+      "heatmap_levels": ["#161B22", "#0E4429", "#006D32", "#26A641", "#49E9A0"]
+    },
+    "light": {
+      "bg_primary": "#FFFFFF",
+      "bg_secondary": "#F6F8FA",
+      "bg_card": "#F1F5F9",
+      "border": "#D0D7DE",
+      "text_primary": "#17212B",
+      "text_secondary": "#57606A",
+      "accent_emerald": "#087F5B",
+      "accent_cyan": "#0369A1",
+      "accent_amber": "#D97706",
+      "accent_red": "#DC2626",
+      "heatmap_levels": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#087F5B"]
+    }
+  }
+}

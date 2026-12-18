@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "date": "2026",
+      "tag": "AWARD",
+      "title": "Cybershadez 2026 — 2nd Prize (Agentic AI)",
+      "detail": "Awarded 2nd place in Agentic AI Idea Presentation"
+    },
+    {
+      "date": "2025–2026",
+      "tag": "EDU",
+      "title": "Master of Computer Applications (MCA)",
+      "detail": "Advancing in AI systems, full-stack engineering, and cloud architecture"
+    },
+    {
+      "date": "2024–2025",
+      "tag": "EXP",
+      "title": "Web Development & PHP Internships",
+      "detail": "Built production web modules, backend APIs, and database-driven apps"
+    },
+    {
+      "date": "2024",
+      "tag": "CERT",
+      "title": "Python, SQL, Git & Data Analytics Certifications",
+      "detail": "Verified foundations in data pipelines, relational databases, and version control"
+    },
+    {
+      "date": "2024",
+      "tag": "EDU",
+      "title": "Bachelor of Computer Applications (BCA)",
+      "detail": "Graduated with strong foundations in software engineering and databases"
+    }
+  ]
+}

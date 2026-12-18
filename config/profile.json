@@ -1,0 +1,26 @@
+{
+  "brand": "HARSH.DEV",
+  "version": "V1.0",
+  "username": "poshiyaharsh",
+  "prompt": "harsh@github:~$",
+  "display_name": "Harsh Poshiya",
+  "role": "AI & Full Stack Developer",
+  "tagline": "Building ideas into intelligent systems.",
+  "education": "MCA",
+  "focus": "AI, Web & Automation",
+  "availability": "OPEN TO WORK",
+  "availability_detail": "Open to internships, full-time roles, freelance & collaborations",
+  "currently_building": [
+    "AI-powered educational & agentic systems",
+    "Full-stack TypeScript & Python web applications",
+    "Local LLM integrations & developer automation",
+    "Self-hosted personal cloud & infrastructure tooling"
+  ],
+  "links": {
+    "github": "https://github.com/poshiyaharsh",
+    "portfolio": "https://harshposhiya.tech",
+    "linkedin": "https://linkedin.com/in/harshposhiya",
+    "behance": "https://www.behance.net/harshposhiya",
+    "email": "harshposhiya92@gmail.com"
+  }
+}
