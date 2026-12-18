@@ -5,8 +5,13 @@
     .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
   </style>
   <rect x="0.75" y="0.75" width="898.5" height="86.5" rx="10" fill="#0F1720" stroke="#25313C" stroke-width="1.5"/>
-  <text x="28" y="36" class="mono" font-size="13" font-weight="600" fill="#49E9A0">&gt; <tspan fill="#F1F5F9">Build. Learn. Innovate. Repeat.</tspan></text>
-  <text x="28" y="64" class="mono" font-size="12.5" fill="#38BDF8">harsh@github:~$</text>
-  <rect x="164" y="52" width="8" height="14" rx="1" fill="#49E9A0" class=""/>
+  <g transform="translate(24, 27) scale(1.000)">
+    <rect x="0" y="0" width="34" height="34" rx="7" fill="#111A24" stroke="#49E9A0" stroke-width="1.4"/>
+    <path d="M8 9 V25 M8 17 H16 M16 9 V25" fill="none" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 25 V9 H24.5 C26.8 9 27.8 10.4 27.8 12.6 C27.8 14.8 26.8 16.2 24.5 16.2 H20" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="72" y="36" class="mono" font-size="13" font-weight="600" fill="#49E9A0">&gt; <tspan fill="#F1F5F9">Build. Learn. Innovate. Repeat.</tspan></text>
+  <text x="72" y="64" class="mono" font-size="12.5" fill="#38BDF8">harsh@github:~$</text>
+  <rect x="208" y="52" width="8" height="14" rx="1" fill="#49E9A0" class=""/>
   <text x="872" y="64" text-anchor="end" class="mono" font-size="11" fill="#94A3B8">HARSH.DEV V1.0  •  harshposhiya.tech</text>
 </svg>

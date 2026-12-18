@@ -78,7 +78,7 @@ def render_heatmap_svg(contrib_data: dict[str, Any], theme_name: str, animated: 
     cell_gap = max(2.0, step - cell_size)
     pitch = cell_size + cell_gap
     grid_top = 136
-    height = 296
+    height = 342
 
     css = ""
     if animated:
@@ -166,8 +166,31 @@ def render_heatmap_svg(contrib_data: dict[str, Any], theme_name: str, animated: 
                 f'rx="2.5" fill="{fill}"{anim_attr}/>\n'
             )
 
+    # Monthly contribution sparkline (last 12 months)
+    monthly = metrics.get("monthly", [])[-12:]
+    if monthly:
+        spark_y = 258
+        max_m = max((int(m.get("contributions") or m.get("active_days") or 1) for m in monthly), default=1) or 1
+        bar_w = 52
+        bar_gap = 14
+        parts.append(
+            f'  <text x="32" y="{spark_y + 18}" class="mono" font-size="10" '
+            f'fill="{palette["text_secondary"]}">12M</text>\n'
+        )
+        for m_idx, m_item in enumerate(monthly):
+            val = int(m_item.get("contributions") if m_item.get("contributions") is not None else m_item.get("active_days", 0))
+            bh = max(3, int((val / max_m) * 24))
+            bx = 68 + m_idx * (bar_w + bar_gap)
+            by = spark_y + 24 - bh
+            m_lbl = MONTH_NAMES[int(m_item["month"][5:7]) - 1]
+            parts.append(
+                f'  <rect x="{bx}" y="{by}" width="{bar_w}" height="{bh}" rx="2" fill="{palette["accent_cyan"]}" opacity="0.8"/>\n'
+                f'  <text x="{bx + bar_w / 2:.1f}" y="{spark_y + 38}" text-anchor="middle" class="mono" font-size="9" '
+                f'fill="{palette["text_secondary"]}">{m_lbl}</text>\n'
+            )
+
     # Footer row: Synced timestamp + intensity legend
-    legend_y = height - 28
+    legend_y = height - 24
     parts.append(
         f'  <text x="32" y="{legend_y + 9}" class="mono" font-size="10.5" '
         f'fill="{palette["text_secondary"]}">Synced: {esc(synced_date)} UTC  •  Public GitHub Data</text>\n'

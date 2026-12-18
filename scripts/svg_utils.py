@@ -105,3 +105,18 @@ def truncate_text(text: str, max_len: int) -> str:
     if len(text) <= max_len:
         return text
     return text[: max_len - 1].rstrip() + "…"
+
+
+def monogram_mark(x: int, y: int, palette: dict[str, str], size: int = 34) -> str:
+    """Render an original geometric HP developer monogram vector mark."""
+    s = size / 34.0
+    return (
+        f'  <g transform="translate({x}, {y}) scale({s:.3f})">\n'
+        f'    <rect x="0" y="0" width="34" height="34" rx="7" fill="{palette["bg_card"]}" '
+        f'stroke="{palette["accent_emerald"]}" stroke-width="1.4"/>\n'
+        f'    <path d="M8 9 V25 M8 17 H16 M16 9 V25" fill="none" stroke="{palette["text_primary"]}" '
+        f'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>\n'
+        f'    <path d="M20 25 V9 H24.5 C26.8 9 27.8 10.4 27.8 12.6 C27.8 14.8 26.8 16.2 24.5 16.2 H20" '
+        f'fill="none" stroke="{palette["accent_cyan"]}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>\n'
+        f"  </g>\n"
+    )

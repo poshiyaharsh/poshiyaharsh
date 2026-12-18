@@ -28,6 +28,17 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/tech-stack.svg" /><img src="./assets/generated/light/tech-stack.svg" width="100%" alt="Technology architecture across Frontend, Backend, Databases, AI and Data, Developer Tools, and Infrastructure" /></picture>
 </div>
 
+<details>
+<summary>View layered ecosystem &amp; AI specialization</summary>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/ecosystem.svg" /><img src="./assets/generated/light/ecosystem.svg" width="100%" alt="Layered technology ecosystem architecture" /></picture>
+  <br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/ai-showcase.svg" /><img src="./assets/generated/light/ai-showcase.svg" width="100%" alt="AI and Agentic AI specialization showcase" /></picture>
+</div>
+
+</details>
+
 ---
 
 ### `harsh@github:~$ ls -la ./projects`
@@ -39,7 +50,11 @@
 </div>
 
 <details>
-<summary>Accessible project index (text)</summary>
+<summary>View project architecture flows &amp; text index</summary>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/project-arch.svg" /><img src="./assets/generated/light/project-arch.svg" width="100%" alt="Architecture flow diagrams for KRISHISETU-AI, Clutch, and Hackathon Idea Agent" /></picture>
+</div>
 
 - **[KRISHISETU-AI](https://github.com/poshiyaharsh/KRISHISETU-AI)** (Python, AI / ML, Web) — AI-driven agricultural decision support platform for smarter farming. · [Live Demo](https://krishisetu-ai-gamma.vercel.app/)
 - **[Clutch](https://github.com/poshiyaharsh/clutch)** (C#, ASP.NET Core 8, SQL) — Full-featured hackathon management portal built with ASP.NET Core 8.
@@ -47,6 +62,23 @@
 - **[Hackathon Idea Agent](https://github.com/poshiyaharsh/Hackathon_Idea_Generator_Agent)** (EJS, Gemini, Groq) — Agentic AI web app to generate, refine, and structure hackathon ideas.
 - **[Moonshine Money](https://github.com/poshiyaharsh/Moonshine-Money)** (TypeScript, Frontend, UI/UX) — Modern TypeScript personal finance and money tracking application.
 - **[Developer Portfolio](https://github.com/poshiyaharsh/Portfolio)** (JavaScript, React, Vercel) — Personal developer portfolio showcasing projects, skills, and contact. · [Live Demo](https://harshposhiya.tech)
+
+</details>
+
+---
+
+### `harsh@github:~$ tail -n 6 ./public-activity.log`
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/recent-activity.svg" /><img src="./assets/generated/light/recent-activity.svg" width="100%" alt="Recent public GitHub development activity" /></picture>
+</div>
+
+<details>
+<summary>View annual GitHub activity report</summary>
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/dark/annual-report.svg" /><img src="./assets/generated/light/annual-report.svg" width="100%" alt="Annual GitHub activity report" /></picture>
+</div>
 
 </details>
 
@@ -71,7 +103,7 @@
 
 ### `harsh@github:~$ ./connect`
 
-- **Portfolio:** [harshposhiya.tech](https://harshposhiya.tech)
+- **Portfolio & Resume:** [harshposhiya.tech](https://harshposhiya.tech)
 - **GitHub:** [github.com/poshiyaharsh](https://github.com/poshiyaharsh)
 - **LinkedIn:** [linkedin.com/in/harshposhiya](https://linkedin.com/in/harshposhiya)
 - **Behance:** [behance.net/harshposhiya](https://www.behance.net/harshposhiya)

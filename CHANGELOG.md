@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.0.0] - 2026-12-18
+### Added
+- **V2.0:** Geometric `HP` developer monogram (`svg_utils.monogram_mark`), 100-col HD ASCII portrait upgrade, 12-month contribution bar sparkline in `contributions.svg`, and live public development activity feed (`fetch_activity.py`, `generate_activity.py`).
+- **V3.0:** Layered technology ecosystem diagram (`generate_ecosystem.py`), featured project architecture flows (`generate_project_architectures.py`), AI & Agentic AI specialization showcase (`generate_ai_showcase.py`), and public GitHub releases fetcher (`fetch_releases.py`).
+- **V4.0:** Factual annual GitHub activity report (`generate_annual_report.py`), automated profile health checks (`health_check.py`), WCAG 2.1 contrast validation in `validate_profile.py`, and Portfolio & Resume integration.
+
 ## [1.0.0] - 2026-12-18
 ### Added
 - Graphite Terminal (`HARSH.DEV V1.0`) Dark & Light SVG design system (`config/theme.json`, `docs/DESIGN_SYSTEM.md`).

@@ -5,12 +5,19 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+from fetch_activity import sync_activity
 from fetch_contributions import sync_contributions
+from fetch_releases import sync_releases
 from fetch_repositories import sync_repositories
 from generate_achievements import build_achievements
+from generate_activity import build_activity
+from generate_ai_showcase import build_ai_showcase
+from generate_annual_report import build_annual_report
+from generate_ecosystem import build_ecosystem
 from generate_footer import build_footer
 from generate_header import build_header
 from generate_identity import build_identity
+from generate_project_architectures import build_project_architectures
 from generate_project_cards import build_project_cards
 from generate_tech_stack import build_tech_stack
 from render_heatmap import build_heatmap
@@ -87,6 +94,17 @@ def render_readme_markdown() -> str:
   {_picture_block("./assets/generated/dark/tech-stack.svg", "./assets/generated/light/tech-stack.svg", "Technology architecture across Frontend, Backend, Databases, AI and Data, Developer Tools, and Infrastructure")}
 </div>
 
+<details>
+<summary>View layered ecosystem &amp; AI specialization</summary>
+
+<div align="center">
+  {_picture_block("./assets/generated/dark/ecosystem.svg", "./assets/generated/light/ecosystem.svg", "Layered technology ecosystem architecture")}
+  <br />
+  {_picture_block("./assets/generated/dark/ai-showcase.svg", "./assets/generated/light/ai-showcase.svg", "AI and Agentic AI specialization showcase")}
+</div>
+
+</details>
+
 ---
 
 ### `{profile['prompt']} ls -la ./projects`
@@ -96,9 +114,30 @@ def render_readme_markdown() -> str:
 </div>
 
 <details>
-<summary>Accessible project index (text)</summary>
+<summary>View project architecture flows &amp; text index</summary>
+
+<div align="center">
+  {_picture_block("./assets/generated/dark/project-arch.svg", "./assets/generated/light/project-arch.svg", "Architecture flow diagrams for KRISHISETU-AI, Clutch, and Hackathon Idea Agent")}
+</div>
 
 {project_text_list}
+
+</details>
+
+---
+
+### `{profile['prompt']} tail -n 6 ./public-activity.log`
+
+<div align="center">
+  {_picture_block("./assets/generated/dark/recent-activity.svg", "./assets/generated/light/recent-activity.svg", "Recent public GitHub development activity")}
+</div>
+
+<details>
+<summary>View annual GitHub activity report</summary>
+
+<div align="center">
+  {_picture_block("./assets/generated/dark/annual-report.svg", "./assets/generated/light/annual-report.svg", "Annual GitHub activity report")}
+</div>
 
 </details>
 
@@ -120,7 +159,7 @@ def render_readme_markdown() -> str:
 
 ### `{profile['prompt']} ./connect`
 
-- **Portfolio:** [{links['portfolio'].replace('https://', '')}]({links['portfolio']})
+- **Portfolio & Resume:** [{links['portfolio'].replace('https://', '')}]({links['portfolio']})
 - **GitHub:** [github.com/{profile['username']}]({links['github']})
 - **LinkedIn:** [linkedin.com/in/harshposhiya]({links['linkedin']})
 - **Behance:** [behance.net/harshposhiya]({links['behance']})
@@ -158,15 +197,28 @@ def build(
                 if not (DATA_DIR / "repositories.json").exists():
                     raise
                 print(f"Warning: repository fetch failed, preserving last-known-good data: {exc}")
+            try:
+                sync_activity()
+            except Exception as exc:
+                print(f"Warning: activity fetch failed, preserving cached data: {exc}")
+            try:
+                sync_releases()
+            except Exception as exc:
+                print(f"Warning: releases fetch failed, skipping: {exc}")
 
         if (DATA_DIR / "contributions.json").exists():
             written.extend(build_heatmap(themes=selected_themes, include_static=True))
+            written.extend(build_annual_report(themes=selected_themes, include_static=True))
+        written.extend(build_activity(themes=selected_themes, include_static=True))
         written.extend(build_project_cards(themes=selected_themes))
 
     if mode in ("all", "static"):
         written.extend(build_header(themes=selected_themes, include_static=True))
         written.extend(build_identity(themes=selected_themes, include_static=True))
         written.extend(build_tech_stack(themes=selected_themes, include_static=True))
+        written.extend(build_ecosystem(themes=selected_themes, include_static=True))
+        written.extend(build_ai_showcase(themes=selected_themes, include_static=True))
+        written.extend(build_project_architectures(themes=selected_themes, include_static=True))
         written.extend(build_achievements(themes=selected_themes, include_static=True))
         written.extend(build_footer(themes=selected_themes, include_static=True))
 
