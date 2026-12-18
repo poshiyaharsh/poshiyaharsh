@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 419" width="360" height="419" role="img" aria-label="ASCII Developer Portrait">
+  <title>ASCII Developer Portrait</title>
+  <desc>Monochrome ASCII portrait.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="358.5" height="417.5" rx="8" fill="#111A24" stroke="#25313C" stroke-width="1.5"/>
+  <text x="16" y="22.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                                                                    </text>
+  <text x="16" y="31.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                                                                    </text>
+  <text x="16" y="40.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                                                                    </text>
+  <text x="16" y="49.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                                                                    </text>
+  <text x="16" y="58.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                               .``:`::::::`:. .                     </text>
+  <text x="16" y="67.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                          .`-`--::::::::::::-=+=:-`.                </text>
+  <text x="16" y="76.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                       .`--::--::::``````::--===+++=--..            </text>
+  <text x="16" y="85.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                     .+=:`:`:::::::````::```:::::-==-.:`-.          </text>
+  <text x="16" y="94.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                    -=::::--:::````:`::``````::::::---.             </text>
+  <text x="16" y="103.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  .---::::---::```:::::````````::::-=+=: .. `  ...  </text>
+  <text x="16" y="112.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  .=`:::::::````:``::::``````::::::-==-=.           </text>
+  <text x="16" y="121.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  .=-=-==-::`````:::::``````::::----+*=++ .   . ..  </text>
+  <text x="16" y="130.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  .=-:-::`::```:::::```````::::::--===+=*-          </text>
+  <text x="16" y="139.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  `+-:-`:````:::::```.```:````````::-::--=-:``      </text>
+  <text x="16" y="148.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                   --::``:````::`````````````````:````:--+::--`.    </text>
+  <text x="16" y="157.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                    -`...```````````````````````::::--=+*- .        </text>
+  <text x="16" y="166.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  .-+```..:::``````````......````.```::--*=:.       </text>
+  <text x="16" y="175.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  --=-:``+**+-:``....`.....`..````````:===+-:`. .   </text>
+  <text x="16" y="184.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  :=-:--=cc*=:``````.........``````:::-=*-`.        </text>
+  <text x="16" y="193.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                  `=::=+=+=--==:`...````..````````:-:=++==`.        </text>
+  <text x="16" y="202.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                   :*=-sc==:````......`::`.....`::-+--:.            </text>
+  <text x="16" y="211.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                    ==-cc+:``..   ....`:`.......``:--``:            </text>
+  <text x="16" y="220.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                      =***=:`..   ...`=+=`.......`:`=**+--          </text>
+  <text x="16" y="229.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                      -=*++==--::::--+***=:`````:-=**=-`.           </text>
+  <text x="16" y="238.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                      -:-++*++++=+=***cc**+--==--=*c**:`.           </text>
+  <text x="16" y="247.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                      `::-=+***+++=:`:--:`=++====++=::.             </text>
+  <text x="16" y="256.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                       ```:=**-`..........`::-====-:.               </text>
+  <text x="16" y="265.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9"> .                     :=``:++:```::::::``...:==-:`...              </text>
+  <text x="16" y="274.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                      =c*=```::-==-:`````::::==-:`                  </text>
+  <text x="16" y="283.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">                 .`:+ccc+=--`..`:==-``.`--:``+++*c*==:              </text>
+  <text x="16" y="292.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">          ...``:::```-**+==-:``...```..``..`-++:-==:`:::`:`` .      </text>
+  <text x="16" y="301.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9"> ....`:::::``````````..`::--::```........`:::``````:::---=++*:-```` </text>
+  <text x="16" y="310.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">--::``````````````````........................`````````::-======--++</text>
+  <text x="16" y="319.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">:`:``````````..`..............................`...`.`````````:::--==</text>
+  <text x="16" y="328.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">::``:`````````````................................`..```````::::-===</text>
+  <text x="16" y="337.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">:`````.`.````````..`..............................`.````````::::::--</text>
+  <text x="16" y="346.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">:``````....```````.`................................``..````````::::</text>
+  <text x="16" y="355.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">::```````````````.`..........................`.......``````````````:</text>
+  <text x="16" y="364.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">`````.`....``..````...................................```````````:::</text>
+  <text x="16" y="373.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">``````````````````..```..........................``..`````````:::``:</text>
+  <text x="16" y="382.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">:::::`````````````.```...`......................`.```````````:`:::::</text>
+  <text x="16" y="391.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">:`:``````````````````.``````......................`.````````````````</text>
+  <text x="16" y="400.0" class="mono" font-size="7.5" xml:space="preserve" fill="#F1F5F9">`.``..`..````.`...................................````.`````````.```</text>
+</svg>
