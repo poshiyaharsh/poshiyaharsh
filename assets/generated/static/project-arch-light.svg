@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Project Architecture Flows — Harsh Poshiya">
+  <title>Project Architecture Flows — Harsh Poshiya</title>
+  <desc>High-level system architecture flows for KRISHISETU-AI, Clutch, and Hackathon Idea Agent.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="262.5" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#F6F8FA"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#F6F8FA"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#DC2626" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#D97706" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#087F5B" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#57606A">harsh@github:~$ ./projects --architecture</text>
+  <g>
+    <text x="32" y="82" class="mono" font-size="12" font-weight="700" fill="#087F5B">KRISHISETU-AI</text>
+    <rect x="196" y="58" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="268" y="81" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Farmer Input</text>
+    <line x1="344" y1="77" x2="360" y2="77" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="360,77 355,73.5 355,80.5" fill="#087F5B"/>
+    <rect x="364" y="58" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="436" y="81" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Python ML Core</text>
+    <line x1="512" y1="77" x2="528" y2="77" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="528,77 523,73.5 523,80.5" fill="#087F5B"/>
+    <rect x="532" y="58" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="604" y="81" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Decision Engine</text>
+    <line x1="680" y1="77" x2="696" y2="77" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="696,77 691,73.5 691,80.5" fill="#087F5B"/>
+    <rect x="700" y="58" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="772" y="81" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Vercel UI</text>
+  </g>
+  <g>
+    <text x="32" y="148" class="mono" font-size="12" font-weight="700" fill="#0369A1">Clutch</text>
+    <rect x="196" y="124" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="268" y="147" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Participants</text>
+    <line x1="344" y1="143" x2="360" y2="143" stroke="#0369A1" stroke-width="1.5"/>
+    <polygon points="360,143 355,139.5 355,146.5" fill="#0369A1"/>
+    <rect x="364" y="124" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="436" y="147" text-anchor="middle" class="mono" font-size="11" fill="#17212B">ASP.NET Core 8</text>
+    <line x1="512" y1="143" x2="528" y2="143" stroke="#0369A1" stroke-width="1.5"/>
+    <polygon points="528,143 523,139.5 523,146.5" fill="#0369A1"/>
+    <rect x="532" y="124" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="604" y="147" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Team &amp; Event API</text>
+    <line x1="680" y1="143" x2="696" y2="143" stroke="#0369A1" stroke-width="1.5"/>
+    <polygon points="696,143 691,139.5 691,146.5" fill="#0369A1"/>
+    <rect x="700" y="124" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="772" y="147" text-anchor="middle" class="mono" font-size="11" fill="#17212B">SQL Store</text>
+  </g>
+  <g>
+    <text x="32" y="214" class="mono" font-size="12" font-weight="700" fill="#087F5B">Hackathon Agent</text>
+    <rect x="196" y="190" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="268" y="213" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Prompt / Theme</text>
+    <line x1="344" y1="209" x2="360" y2="209" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="360,209 355,205.5 355,212.5" fill="#087F5B"/>
+    <rect x="364" y="190" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="436" y="213" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Gemini + Groq</text>
+    <line x1="512" y1="209" x2="528" y2="209" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="528,209 523,205.5 523,212.5" fill="#087F5B"/>
+    <rect x="532" y="190" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="604" y="213" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Agentic Refiner</text>
+    <line x1="680" y1="209" x2="696" y2="209" stroke="#087F5B" stroke-width="1.5"/>
+    <polygon points="696,209 691,205.5 691,212.5" fill="#087F5B"/>
+    <rect x="700" y="190" width="144" height="38" rx="6" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="772" y="213" text-anchor="middle" class="mono" font-size="11" fill="#17212B">Project Spec</text>
+  </g>
+</svg>

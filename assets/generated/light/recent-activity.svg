@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" width="900" height="234" role="img" aria-label="Recent Public Activity — Harsh Poshiya">
+  <title>Recent Public Activity — Harsh Poshiya</title>
+  <desc>Recent public GitHub pushes, creations, and repository activity.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+    @keyframes actIn { from { opacity: 0; } to { opacity: 1; } }
+    .arow { opacity: 0; animation: actIn 0.35s ease-out forwards; }
+    @media (prefers-reduced-motion: reduce) { .arow { opacity: 1; animation: none; } }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="232.5" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#F6F8FA"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#F6F8FA"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#DC2626" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#D97706" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#087F5B" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#57606A">harsh@github:~$ tail -n 6 ./public-activity.log</text>
+  <g class="arow" style="animation-delay: 0.00s">
+    <text x="32" y="70" class="mono" font-size="11" fill="#57606A">2026-12-15</text>
+    <rect x="118" y="58" width="60" height="16" rx="3" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="148" y="69.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0369A1">STAR</text>
+    <text x="192" y="70" class="mono" font-size="11.5" font-weight="600" fill="#17212B">harry0703/MoneyPrinterTurbo</text>
+    <text x="868" y="70" text-anchor="end" class="mono" font-size="11" fill="#57606A">Starred repository</text>
+  </g>
+  <g class="arow" style="animation-delay: 0.07s">
+    <text x="32" y="102" class="mono" font-size="11" fill="#57606A">2026-12-03</text>
+    <rect x="118" y="90" width="60" height="16" rx="3" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="148" y="101.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#087F5B">PUSH</text>
+    <text x="192" y="102" class="mono" font-size="11.5" font-weight="600" fill="#17212B">poshiyaharsh/Moonshine-Money</text>
+    <text x="868" y="102" text-anchor="end" class="mono" font-size="11" fill="#57606A">Pushed updates</text>
+  </g>
+  <g class="arow" style="animation-delay: 0.14s">
+    <text x="32" y="134" class="mono" font-size="11" fill="#57606A">2026-11-26</text>
+    <rect x="118" y="122" width="60" height="16" rx="3" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="148" y="133.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#087F5B">PUSH</text>
+    <text x="192" y="134" class="mono" font-size="11.5" font-weight="600" fill="#17212B">poshiyaharsh/servicegrid</text>
+    <text x="868" y="134" text-anchor="end" class="mono" font-size="11" fill="#57606A">Pushed updates</text>
+  </g>
+  <g class="arow" style="animation-delay: 0.21s">
+    <text x="32" y="166" class="mono" font-size="11" fill="#57606A">2026-11-26</text>
+    <rect x="118" y="154" width="60" height="16" rx="3" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="148" y="165.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0369A1">CREATE</text>
+    <text x="192" y="166" class="mono" font-size="11.5" font-weight="600" fill="#17212B">poshiyaharsh/servicegrid</text>
+    <text x="868" y="166" text-anchor="end" class="mono" font-size="11" fill="#57606A">Created branch</text>
+  </g>
+  <g class="arow" style="animation-delay: 0.28s">
+    <text x="32" y="198" class="mono" font-size="11" fill="#57606A">2026-11-17</text>
+    <rect x="118" y="186" width="60" height="16" rx="3" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <text x="148" y="197.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#087F5B">PUSH</text>
+    <text x="192" y="198" class="mono" font-size="11.5" font-weight="600" fill="#17212B">poshiyaharsh/KRISHISETU-AI</text>
+    <text x="868" y="198" text-anchor="end" class="mono" font-size="11" fill="#57606A">Pushed updates</text>
+  </g>
+</svg>

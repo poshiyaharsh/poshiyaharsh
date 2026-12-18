@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="900" height="196" role="img" aria-label="AI &amp; Agentic AI Specialization — Harsh Poshiya">
+  <title>AI &amp; Agentic AI Specialization — Harsh Poshiya</title>
+  <desc>Local LLM integration, Agentic AI workflows, and NLP/ML engineering.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+    @keyframes aiIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .aicard { opacity: 0; animation: aiIn 0.4s ease-out forwards; }
+    @media (prefers-reduced-motion: reduce) { .aicard { opacity: 1; animation: none; transform: none; } }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="194.5" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#F6F8FA"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#F6F8FA"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#DC2626" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#D97706" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#087F5B" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#57606A">harsh@github:~$ cat ./ai-specialization.md</text>
+  <g class="aicard" style="animation-delay: 0.00s">
+    <rect x="28" y="54" width="270" height="118" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="28" y="68" width="3" height="18" rx="1.5" fill="#087F5B"/>
+    <text x="42" y="82" class="mono" font-size="11.5" font-weight="700" fill="#087F5B">LOCAL LLM SYSTEMS</text>
+    <text x="42" y="106" class="mono" font-size="11" font-weight="600" fill="#17212B">Ollama  •  Offline Inference</text>
+    <text x="42" y="130" class="mono" font-size="10" fill="#57606A">Privacy-first local model execution </text>
+    <text x="42" y="146" class="mono" font-size="10" fill="#57606A">&amp; prompting</text>
+  </g>
+  <g class="aicard" style="animation-delay: 0.10s">
+    <rect x="315" y="54" width="270" height="118" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="315" y="68" width="3" height="18" rx="1.5" fill="#0369A1"/>
+    <text x="329" y="82" class="mono" font-size="11.5" font-weight="700" fill="#0369A1">AGENTIC AI WORKFLOWS</text>
+    <text x="329" y="106" class="mono" font-size="11" font-weight="600" fill="#17212B">Gemini  •  Groq  •  Tool Use</text>
+    <text x="329" y="130" class="mono" font-size="10" fill="#57606A">Multi-step ideation, planning &amp; eval</text>
+    <text x="329" y="146" class="mono" font-size="10" fill="#57606A">uation agents</text>
+  </g>
+  <g class="aicard" style="animation-delay: 0.20s">
+    <rect x="602" y="54" width="270" height="118" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="602" y="68" width="3" height="18" rx="1.5" fill="#087F5B"/>
+    <text x="616" y="82" class="mono" font-size="11.5" font-weight="700" fill="#087F5B">DATA &amp; NLP PIPELINES</text>
+    <text x="616" y="106" class="mono" font-size="11" font-weight="600" fill="#17212B">Python  •  Pandas  •  Scikit-learn</text>
+    <text x="616" y="130" class="mono" font-size="10" fill="#57606A">Structured text analysis, ML &amp; autom</text>
+    <text x="616" y="146" class="mono" font-size="10" fill="#57606A">ation scripts</text>
+  </g>
+</svg>

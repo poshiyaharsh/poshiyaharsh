@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" width="900" height="204" role="img" aria-label="Annual Activity Report — Harsh Poshiya">
+  <title>Annual Activity Report — Harsh Poshiya</title>
+  <desc>Factual annual GitHub activity summary from public contributions and repositories.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="202.5" rx="12" fill="#090D12" stroke="#25313C" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#0F1720"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#0F1720"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#25313C" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#49E9A0" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">harsh@github:~$ ./annual-report --public-only</text>
+  <rect x="28" y="52" width="844" height="128" rx="8" fill="#111A24" stroke="#25313C"/>
+  <text x="46" y="80" class="mono" font-size="11" font-weight="700" fill="#94A3B8">WINDOW         </text>
+  <text x="190" y="80" class="mono" font-size="12" font-weight="600" fill="#F1F5F9">2025-12-14 → 2026-12-18</text>
+  <text x="46" y="107" class="mono" font-size="11" font-weight="700" fill="#94A3B8">CONTRIBUTIONS  </text>
+  <text x="190" y="107" class="mono" font-size="12" font-weight="600" fill="#49E9A0">380 total  •  47 active days</text>
+  <text x="46" y="134" class="mono" font-size="11" font-weight="700" fill="#94A3B8">PEAK MONTH     </text>
+  <text x="190" y="134" class="mono" font-size="12" font-weight="600" fill="#38BDF8">2026-11 (154)</text>
+  <text x="46" y="161" class="mono" font-size="11" font-weight="700" fill="#94A3B8">REPOSITORIES   </text>
+  <text x="190" y="161" class="mono" font-size="12" font-weight="600" fill="#F1F5F9">21 active public repositories  •  Longest streak: 7 days</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 314" width="900" height="314" role="img" aria-label="Technology Ecosystem Architecture — Harsh Poshiya">
+  <title>Technology Ecosystem Architecture — Harsh Poshiya</title>
+  <desc>Layered engineering architecture from UI to AI, APIs, Data, and Infrastructure.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="898.5" height="312.5" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="11" fill="#F6F8FA"/>
+  <rect x="1.5" y="24" width="897" height="12" fill="#F6F8FA"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5" fill="#DC2626" opacity="0.85"/>
+  <circle cx="39" cy="18.5" r="5" fill="#D97706" opacity="0.85"/>
+  <circle cx="56" cy="18.5" r="5" fill="#087F5B" opacity="0.85"/>
+  <text x="450" y="22.5" text-anchor="middle" class="mono" font-size="11.5" fill="#57606A">harsh@github:~$ ./architecture --ecosystem</text>
+  <g>
+    <rect x="28" y="54" width="844" height="48" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="28" y="66" width="3.5" height="24" rx="1.5" fill="#087F5B"/>
+    <text x="46" y="82" class="mono" font-size="11.5" font-weight="700" fill="#087F5B">INTERFACE LAYER</text>
+    <text x="230" y="82" class="mono" font-size="11.5" fill="#17212B">React.js  •  TypeScript  •  Tailwind CSS  •  Responsive Web</text>
+    <line x1="450" y1="102" x2="450" y2="116" stroke="#D0D7DE" stroke-width="1.5" stroke-dasharray="3,2"/>
+  </g>
+  <g>
+    <rect x="28" y="116" width="844" height="48" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="28" y="128" width="3.5" height="24" rx="1.5" fill="#0369A1"/>
+    <text x="46" y="144" class="mono" font-size="11.5" font-weight="700" fill="#0369A1">AI &amp; AGENTIC LAYER</text>
+    <text x="230" y="144" class="mono" font-size="11.5" fill="#17212B">Ollama  •  Local LLMs  •  Gemini / Groq  •  Agentic Workflows  •  NLP</text>
+    <line x1="450" y1="164" x2="450" y2="178" stroke="#D0D7DE" stroke-width="1.5" stroke-dasharray="3,2"/>
+  </g>
+  <g>
+    <rect x="28" y="178" width="844" height="48" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="28" y="190" width="3.5" height="24" rx="1.5" fill="#087F5B"/>
+    <text x="46" y="206" class="mono" font-size="11.5" font-weight="700" fill="#087F5B">APPLICATION &amp; API</text>
+    <text x="230" y="206" class="mono" font-size="11.5" fill="#17212B">Python / Django  •  Node.js / Express  •  ASP.NET Core 8 (C#)  •  PHP</text>
+    <line x1="450" y1="226" x2="450" y2="240" stroke="#D0D7DE" stroke-width="1.5" stroke-dasharray="3,2"/>
+  </g>
+  <g>
+    <rect x="28" y="240" width="844" height="48" rx="8" fill="#F1F5F9" stroke="#D0D7DE"/>
+    <rect x="28" y="252" width="3.5" height="24" rx="1.5" fill="#0369A1"/>
+    <text x="46" y="268" class="mono" font-size="11.5" font-weight="700" fill="#0369A1">DATA &amp; INFRASTRUCTURE</text>
+    <text x="230" y="268" class="mono" font-size="11.5" fill="#17212B">MySQL  •  MongoDB  •  SQL Server  •  Linux  •  GitHub Actions  •  Self-Hosted</text>
+  </g>
+</svg>

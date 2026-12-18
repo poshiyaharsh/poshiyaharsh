@@ -11,6 +11,7 @@ from svg_utils import (
     esc,
     get_theme,
     load_json,
+    monogram_mark,
     svg_header,
 )
 
@@ -41,11 +42,12 @@ def render_footer_svg(theme_name: str, animated: bool = True) -> str:
         ),
         f'  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="10" '
         f'fill="{palette["bg_secondary"]}" stroke="{palette["border"]}" stroke-width="1.5"/>\n',
-        f'  <text x="28" y="36" class="mono" font-size="13" font-weight="600" '
+        monogram_mark(24, 27, palette, size=34),
+        f'  <text x="72" y="36" class="mono" font-size="13" font-weight="600" '
         f'fill="{palette["accent_emerald"]}">&gt; <tspan fill="{palette["text_primary"]}">Build. Learn. Innovate. Repeat.</tspan></text>\n',
-        f'  <text x="28" y="64" class="mono" font-size="12.5" '
+        f'  <text x="72" y="64" class="mono" font-size="12.5" '
         f'fill="{palette["accent_cyan"]}">{esc(profile["prompt"])}</text>\n',
-        f'  <rect x="164" y="52" width="8" height="14" rx="1" fill="{palette["accent_emerald"]}" class="{cursor_cls}"/>\n',
+        f'  <rect x="208" y="52" width="8" height="14" rx="1" fill="{palette["accent_emerald"]}" class="{cursor_cls}"/>\n',
         f'  <text x="{width - 28}" y="64" text-anchor="end" class="mono" font-size="11" '
         f'fill="{palette["text_secondary"]}">{esc(profile["brand"])} {esc(profile["version"])}  •  harshposhiya.tech</text>\n',
         "</svg>\n",

@@ -11,6 +11,7 @@ from svg_utils import (
     esc,
     get_theme,
     load_json,
+    monogram_mark,
     svg_header,
     terminal_frame,
 )
@@ -52,8 +53,9 @@ def render_header_svg(theme_name: str, animated: bool = True) -> str:
     parts = [
         svg_header(width, height, title, desc, font_family, css),
         terminal_frame(width, height, palette, f"{profile['prompt']} ./initialize-profile"),
+        monogram_mark(32, 54, palette, size=36),
         f'  <g{g1}>\n'
-        f'    <text x="32" y="84" class="mono" font-size="30" font-weight="700" letter-spacing="1.5" '
+        f'    <text x="80" y="80" class="mono" font-size="29" font-weight="700" letter-spacing="1.5" '
         f'fill="{palette["text_primary"]}">{esc(profile["display_name"].upper())}</text>\n'
         f"  </g>\n",
         f'  <g{g2}>\n'

@@ -38,10 +38,17 @@ def render_identity_svg(theme_name: str, animated: bool = True) -> str:
     has_portrait = portrait_file.exists()
     if has_portrait:
         ascii_data = load_json(portrait_file)
-        ascii_lines = ascii_data.get("lines", [])[:44]
-        ascii_font_size = 5.4
-        ascii_line_h = 6.8
-        height = max(320, 90 + int(len(ascii_lines) * ascii_line_h))
+        all_lines = ascii_data.get("lines", [])
+        cols = max((len(l) for l in all_lines), default=68)
+        if cols >= 90:
+            ascii_lines = all_lines[:56]
+            ascii_font_size = 3.9
+            ascii_line_h = 5.1
+        else:
+            ascii_lines = all_lines[:44]
+            ascii_font_size = 5.4
+            ascii_line_h = 6.8
+        height = max(330, 86 + int(len(ascii_lines) * ascii_line_h))
     else:
         ascii_lines = DEFAULT_MONOGRAM_ART
         height = 310
